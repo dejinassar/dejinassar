@@ -11,7 +11,7 @@
 ### 🧩 About Me
 - 🔭 Currently working on **cloud-native projects** and **DevOps automation pipelines**  
 - 🌱 Learning **Linux, Bash, Docker, Kubernetes, Terraform, CI/CD, and Cloud infrastructure**  
-- 🤖 Exploring **AI for automation** and intelligent DevOps workflows  
+- 🤖 Exploring **automation and intelligent DevOps workflows**    
 - 👯 Looking to collaborate on **open-source DevOps and cloud projects**  
 - 💬 Ask me about **Linux, Docker, GitHub Actions, or Cloud Deployments**  
 - ⚡ Fun fact: I like turning ideas into systems that just work  
