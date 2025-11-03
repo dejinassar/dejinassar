@@ -1,6 +1,6 @@
 # 👋 Hey there, I'm Ibrahim Nassar (aka ibrocoded)
 
- **DevOps | Cloud | AI Automation**  
+ **DevOps Engineer | Site Reliability Engineer | Cloud & Automation**  
  
  Passionate about building scalable systems, automating workflows, and bridging the gap between development and operations.  
  
